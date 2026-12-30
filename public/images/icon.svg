@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Every edge sits on a multiple of 4, so it stays sharp at 16px. -->
+  <rect width="64" height="64" rx="10" fill="#0f3529"/>
+  <path d="M14 4v56M4 14h56M26 4v56M4 26h56M38 4v56M4 38h56M50 4v56M4 50h56" stroke="#efeee6" stroke-width="4"/>
+  <rect x="8" y="8" width="48" height="48" rx="3" fill="#ecb94f"/>
+  <path d="M16 16h32v8H36v24h-8V24H16z" fill="#0f3529"/>
+</svg>
